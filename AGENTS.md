@@ -28,7 +28,7 @@ The specification says which stage and gate allow each piece of work.
 * Every line of code and every comment is at most 120 characters long.
   `.toml` files are an exception to this rule.
 * Each `struct`, `enum`, `impl`, `fn` or `#[cfg(test)]` declaration is preceded by a decorator comment line composed of repeated pairs of `space hyphen` charatacters up until column 120.
-* The above rule does not apply to the first function declared within an `impl`.
+* The above rule does not apply to the first item declared within an `impl`.
 * All `use` statements avoid repeating crate prefixes.
    So instead of writing:
    ```
