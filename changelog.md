@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Added
 
-- Add a `changelog.md` file (``)
+- Add a `changelog.md` file (`0fc0f81`)
 - Implement G0C core functionality (`55d1f3c`)
 - Restore Phase 1 specification history, record scoped waiver, and refine research protocol in v1.6 (`006124c`)
 - Keep licensed ISO reference documents out of the tracked tree (`8b7fbd8`)
