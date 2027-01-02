@@ -1,0 +1,6 @@
+# The Rust release used to build, lint and test this workspace, locally and in CI.
+# The CI workflow names the same version.
+# Change both together, run the checks in scripts/check.sh, and commit them in one change.
+[toolchain]
+channel = "1.100.0"
+components = ["clippy", "rustfmt"]

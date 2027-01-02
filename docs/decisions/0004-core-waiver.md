@@ -18,26 +18,21 @@
 
 ## Decision and consequences
 
-Permit S1–S3 CoreV1 development only after G0C and G0R. Reserve but gate
-Property/Subclass, nonempty property rules and semantic-layer queries.
-Persist immutable capability profiles and retain replay of core_v1 maps.
-Do not implement or enable Part 5-dependent projection, ontology,
-navigation, merge algebra or legends until G0P and G2C pass. Version DTO
-changes explicitly; strict published-standard conformance remains a
-decision at G1.
+* Permit S1–S3 CoreV1 development only after G0C and G0R. Reserve but gate
+* Property/Subclass, nonempty property rules and semantic-layer queries.
+* Persist immutable capability profiles and retain replay of core_v1 maps.
+* Do not implement or enable Part 5-dependent projection, ontology, navigation, merge algebra or legends until G0P and G2C pass.
+* Version DTO changes explicitly; strict published-standard conformance remains a decision at G1.
 
-The native identity, evidence and transactional/persistence mechanisms are
-independent of unverified final-edition semantics. The committee draft does
-not establish the requirements of the published final standard.
+The native identity, evidence and transactional/persistence mechanisms are independent of unverified final-edition semantics.
+The committee draft does not establish the requirements of the published final standard.
 
 ## Acceptance evidence and outstanding work
 
 The waiver is approved; this is not passage of G0C, G0R or G0P.
-The owner elected on 31 December 2026 to untrack and ignore the ISO reference
-without rewriting public history. Cleanup commit
-`8b7fbd8cc0fb6ed0bb201010c04268e71eb6e18f` removed the tracked reference
-and added the ignore rule; historical exposure remains.
+The owner elected on 31 December 2026 to untrack and ignore the ISO reference without rewriting public history.
+Cleanup commit `8b7fbd8cc0fb6ed0bb201010c04268e71eb6e18f` removed the tracked reference and added the ignore rule; historical exposure remains.
 
-Use v1.6 for current research protocol and scope. Repository, actual
-toolchain/CI checks and complete preregistration remain prerequisites.
+Use v1.6 for current research protocol and scope. Repository, actual toolchain/CI checks and complete preregistration remain prerequisites.
+
 No approval of G1, G2, G2-min or G2R is implied.
